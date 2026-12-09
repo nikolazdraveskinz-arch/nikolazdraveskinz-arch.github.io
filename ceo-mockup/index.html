@@ -347,7 +347,7 @@ summary{cursor:pointer;font-size:14px;font-weight:500}details p{font-size:14px;m
 <div class="wrap">
 <div class="cols">
 <div><div class="logo"><b>CEO</b><small style="color:var(--cream)">SPA &amp; TATTOO</small></div><p style="margin:18px 0 0;max-width:280px">Трајна шминка, SMP, тетоважи и СПА третмани во Скопје.</p></div>
-<div><h4>Контакт</h4>[Адреса], Скопје<br>[Телефон] · WhatsApp<br>Пон–Саб [работно време]</div>
+<div><h4>Контакт</h4><a href="https://maps.google.com/?q=CEO+SPA+%26+TATTOO,+Isaija+Mazovski+31,+Skopje">Исаија Мажовски 31, Скопје</a><a href="tel:+38975862527">+389 75 862 527 · WhatsApp</a><span style="display:block;margin-top:10px">Пон, Сре, Пет: 12–19 ч<br>Вто, Чет: 09–17 ч<br>Саб: 10–13 ч · Нед: затворено</span></div>
 <div><h4>Следи не</h4><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">WhatsApp</a></div>
 <div><h4>Брзи линкови</h4><a href="#uslugi">Услуги</a><a href="#zakazi">Закажување</a><a href="#" onclick="openChat();return false">AI асистент</a></div>
 </div>
@@ -420,14 +420,14 @@ $('bookForm').addEventListener('submit',e=>{e.preventDefault();
 if(!$('nm').value.trim()||!$('ph').value.trim()||!$('gdpr').checked||slot<0){$('err').textContent=slot<0?'Избери слободен термин.':'Внеси име, телефон и прифати ја политиката за приватност.';$('err').style.display='block';return}
 $('err').style.display='none';
 $('doneWhen').textContent=`${DF[day]}, ${D[day][1]} декември · ${T[slot]}`;
-$('doneWhat').textContent=`Бесплатна консултација · ${S[$('svcSel').value].n} · [Адреса], Скопје`;
+$('doneWhat').textContent=`Бесплатна консултација · ${S[$('svcSel').value].n} · Исаија Мажовски 31, Скопје`;
 $('bookForm').style.display='none';$('done').style.display='block';$('zakazi').scrollIntoView({behavior:'smooth'})});
 function resetBooking(){$('done').style.display='none';$('bookForm').style.display='block'}
 
 const QA=[
 {l:'Колку чинат обрвите?',a:'Пудер обрвите чинат <strong>180 €</strong> (11.070 ден.) и вклучуваат корекција по 4–6 недели. Заздравувањето трае околу <strong>7 дена</strong>.'},
 {l:'Дали боли?',a:'Користиме локална крема за анестезија, па повеќето клиенти чувствуваат само благо гребење.'},
-{l:'Работно време',a:'Пон–Саб, [работно време]. Термин можеш да закажеш онлајн во секое време.'},
+{l:'Работно време',a:'Пон, Сре, Пет: 12–19 ч · Вто, Чет: 09–17 ч · Саб: 10–13 ч · Нед: затворено. Термин можеш да закажеш онлајн во секое време.'},
 {l:'Зборувам со човек',a:'Секако. Те поврзувам со тимот на WhatsApp — одговараат во работно време.'}];
 $('qc').innerHTML=QA.map((x,i)=>`<button type="button" onclick="reply(${i})">${x.l}</button>`).join('');
 function add(cls,html){const d=document.createElement('div');d.className='m '+cls;d.innerHTML=html;$('msgs').appendChild(d);$('msgs').scrollTop=1e6;return d}
