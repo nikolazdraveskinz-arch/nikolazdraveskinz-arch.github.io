@@ -68,6 +68,7 @@ section.block{padding:96px 0}
 .svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .card{background:var(--cream);padding:28px 24px;display:flex;flex-direction:column;gap:8px;text-align:left;border:0;cursor:pointer;min-height:200px;transition:transform .2s,box-shadow .2s;color:var(--ink)}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(10,10,10,.08)}
+.card{padding:0 0 24px;overflow:hidden}.card>*:not(.cimg){margin-left:24px;margin-right:24px}.cimg{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;margin-bottom:14px;transition:transform .4s}.card:hover .cimg{transform:scale(1.03)}.card.wide .cimg{aspect-ratio:8/3}
 .card h3{font-size:28px;font-weight:600}
 .card .sub{font-size:13px;color:var(--muted);line-height:1.5}
 .card .pr{margin-top:auto;font-size:15px;font-weight:600;color:var(--gold-d);display:flex;justify-content:space-between;align-items:center}
@@ -75,7 +76,7 @@ section.block{padding:96px 0}
 .card.dark{background:var(--ink);color:var(--cream)}.card.dark .sub{color:#CFC8BC}.card.dark .pr{color:var(--gold)}.card.dark .pr i{color:var(--cream)}
 .card.wide{grid-column:span 2}
 @media(max-width:1000px){.svc{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:520px){.svc{grid-template-columns:1fr}.card.wide{grid-column:auto}.card{min-height:0;padding:22px 20px}.card .pr{margin-top:14px}}
+@media(max-width:520px){.svc{grid-template-columns:1fr}.card.wide{grid-column:auto}.card{min-height:0}.card.wide .cimg{aspect-ratio:4/3}.card .pr{margin-top:14px}}
 
 /* before/after */
 .ba{background:#FAF8F4}
@@ -139,7 +140,7 @@ section.block{padding:96px 0}
 
 /* instagram */
 .ig{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
-.ig div{aspect-ratio:1;background:var(--sand)}.ig div:nth-child(3n+2){background:var(--line)}.ig div:nth-child(3n){background:#1F1C19}
+.ig img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:var(--sand)}
 @media(max-width:700px){.ig{grid-template-columns:repeat(3,1fr)}}
 
 /* footer */
@@ -218,7 +219,7 @@ summary{cursor:pointer;font-size:14px;font-weight:500}details p{font-size:14px;m
 <button class="btn btn-line" onclick="openChat()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A86A" stroke-width="1.6"><path d="M4 5h16v11H9l-5 4z"/></svg>Прашај не било што</button>
 </div>
 </div>
-<div class="ph" data-picture-slot>Фотографија: студио / работа
+<div class="ph" style="background:#26231F url(https://images.unsplash.com/photo-1785860945533-918a531bcdeb?auto=format&fit=crop&w=1000&q=70) center/cover" role="img" aria-label="Третман на обрви во студио">
 <div class="badge"><b>★ [4.9]</b><span>Google оценки</span></div>
 </div>
 </div>
@@ -337,7 +338,7 @@ summary{cursor:pointer;font-size:14px;font-weight:500}details p{font-size:14px;m
 <section class="block" aria-label="Instagram">
 <div class="wrap">
 <div class="head"><div><span class="eyebrow">Следи не</span><h2>Instagram</h2></div><a href="#" style="color:var(--gold-d);font-weight:500">@ceo_spa_tattoo →</a></div>
-<div class="ig"><div></div><div></div><div></div><div></div><div></div><div></div></div>
+<div class="ig"><img src="https://images.unsplash.com/photo-1568515045052-f9a854d70bfd?auto=format&fit=crop&w=400&h=400&q=70" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=400&h=400&q=70" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1772915022472-ffc1df2d6051?auto=format&fit=crop&w=400&h=400&q=70" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1651839633408-3fccd671b832?auto=format&fit=crop&w=400&h=400&q=70" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1620733723572-11c53f73a416?auto=format&fit=crop&w=400&h=400&q=70" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1631214499500-2e34edcaccfe?auto=format&fit=crop&w=400&h=400&q=70" alt="" loading="lazy"></div>
 </div>
 </section>
 </main>
@@ -350,7 +351,7 @@ summary{cursor:pointer;font-size:14px;font-weight:500}details p{font-size:14px;m
 <div><h4>Следи не</h4><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">WhatsApp</a></div>
 <div><h4>Брзи линкови</h4><a href="#uslugi">Услуги</a><a href="#zakazi">Закажување</a><a href="#" onclick="openChat();return false">AI асистент</a></div>
 </div>
-<div class="base"><span>© 2026 CEO SPA &amp; TATTOO · <a href="#">Политика за приватност</a></span><a href="Admin.html">Најава за тимот →</a></div>
+<div class="base"><span>© 2026 CEO SPA &amp; TATTOO · <a href="#">Политика за приватност</a> · Демо фотографии: <a href="https://unsplash.com">Unsplash</a></span><a href="Admin.html">Најава за тимот →</a></div>
 </div>
 </footer>
 
@@ -358,7 +359,7 @@ summary{cursor:pointer;font-size:14px;font-weight:500}details p{font-size:14px;m
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" onclick="if(event.target===this)closeSvc()">
 <div class="sheet">
 <button class="x" aria-label="Затвори" onclick="closeSvc()">×</button>
-<div class="ph" id="mPh">Фотографија</div>
+<div class="ph" id="mPh" style="background-size:cover;background-position:center"></div>
 <div class="body">
 <span class="eyebrow" id="mCat"></span>
 <h3 id="mTitle"></h3>
@@ -389,20 +390,21 @@ summary{cursor:pointer;font-size:14px;font-weight:500}details p{font-size:14px;m
 </div>
 
 <script>
+const IMG=(id,w)=>`https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=70`;
 const S=[
-{n:'Обрви',sub:'Пудер · Микроблејдинг',p:'180 €',den:'11.070 ден.',cat:'Трајна шминка · PMU',ses:'2',heal:'7 дена',last:'трае 1–3 год.',d:'Пудер обрви и микроблејдинг што изгледаат природно и на дневна светлина. Секоја форма ја цртаме рачно според твоето лице, пред да почнеме.'},
-{n:'Усни',sub:'Lip Blush',p:'160 €',den:'9.840 ден.',cat:'Трајна шминка · PMU',ses:'2',heal:'5–7 дена',last:'трае 1–3 год.',d:'Нежна, природна боја и појасна контура на усните. Нијансата ја избираме заедно, според тонот на кожата.'},
-{n:'Ајлајнер',sub:'Трајна линија',p:'120 €',den:'7.380 ден.',cat:'Трајна шминка · PMU',ses:'2',heal:'5 дена',last:'трае 1–3 год.',d:'Тенка линија меѓу трепките или поизразен ајлајнер — секое утро без цртање.'},
-{n:'Коса · SMP',sub:'Скалп пигментација',p:'600–1200 €',den:'по проценка',cat:'SMP',ses:'2–3',heal:'5–7 дена',last:'трае 3–5 год.',d:'Скалп микропигментација што визуелно ја згуснува косата или создава ефект на кратко избричена коса.',dark:1},
-{n:'Тетоважа',sub:'Fine line · Cover-up',p:'од 80 €',den:'од 4.920 ден.',cat:'Tattoo',ses:'1+',heal:'2–3 нед.',last:'трајна',d:'Fine line, минималистички дизајни и прекривање на стари тетоважи. Дизајнот го цртаме по твоја идеја.'},
-{n:'Тело и СПА',sub:'Масажи · Обликување',p:'од 30 €',den:'од 1.850 ден.',cat:'СПА',ses:'по избор',heal:'—',last:'',d:'Релаксирачки и терапевтски масажи и третмани за обликување на телото.'},
-{n:'Нокти и убавина',sub:'Руски педикир · Маникир · Депилација · Трепки',p:'од 25 €',den:'од 1.540 ден.',cat:'Убавина',ses:'по избор',heal:'—',last:'',d:'Маникир, руски педикир, депилација и третмани за трепки — сè на едно место.',wide:1}
+{n:'Обрви',img:'photo-1581003250898-36050e78fcd3',sub:'Пудер · Микроблејдинг',p:'180 €',den:'11.070 ден.',cat:'Трајна шминка · PMU',ses:'2',heal:'7 дена',last:'трае 1–3 год.',d:'Пудер обрви и микроблејдинг што изгледаат природно и на дневна светлина. Секоја форма ја цртаме рачно според твоето лице, пред да почнеме.'},
+{n:'Усни',img:'photo-1654374504608-67c4cfe65fca',sub:'Lip Blush',p:'160 €',den:'9.840 ден.',cat:'Трајна шминка · PMU',ses:'2',heal:'5–7 дена',last:'трае 1–3 год.',d:'Нежна, природна боја и појасна контура на усните. Нијансата ја избираме заедно, според тонот на кожата.'},
+{n:'Ајлајнер',img:'photo-1783110782727-b1b79df0c06f',sub:'Трајна линија',p:'120 €',den:'7.380 ден.',cat:'Трајна шминка · PMU',ses:'2',heal:'5 дена',last:'трае 1–3 год.',d:'Тенка линија меѓу трепките или поизразен ајлајнер — секое утро без цртање.'},
+{n:'Коса · SMP',img:'photo-1593702275687-f8b402bf1fb5',sub:'Скалп пигментација',p:'600–1200 €',den:'по проценка',cat:'SMP',ses:'2–3',heal:'5–7 дена',last:'трае 3–5 год.',d:'Скалп микропигментација што визуелно ја згуснува косата или создава ефект на кратко избричена коса.',dark:1},
+{n:'Тетоважа',img:'photo-1769605767701-6e5a680ef685',sub:'Fine line · Cover-up',p:'од 80 €',den:'од 4.920 ден.',cat:'Tattoo',ses:'1+',heal:'2–3 нед.',last:'трајна',d:'Fine line, минималистички дизајни и прекривање на стари тетоважи. Дизајнот го цртаме по твоја идеја.'},
+{n:'Тело и СПА',img:'photo-1600334089648-b0d9d3028eb2',sub:'Масажи · Обликување',p:'од 30 €',den:'од 1.850 ден.',cat:'СПА',ses:'по избор',heal:'—',last:'',d:'Релаксирачки и терапевтски масажи и третмани за обликување на телото.'},
+{n:'Нокти и убавина',img:'photo-1632345031435-8727f6897d53',sub:'Руски педикир · Маникир · Депилација · Трепки',p:'од 25 €',den:'од 1.540 ден.',cat:'Убавина',ses:'по избор',heal:'—',last:'',d:'Маникир, руски педикир, депилација и третмани за трепки — сè на едно место.',wide:1}
 ];
 let cur=0,day=1,slot=2;
 const $=id=>document.getElementById(id);
-$('svc').innerHTML=S.map((s,i)=>`<button class="card${s.dark?' dark':''}${s.wide?' wide':''}" onclick="openSvc(${i})"><h3>${s.n}</h3><span class="sub">${s.sub}</span><span class="pr">${s.p}<i>Детали →</i></span></button>`).join('');
+$('svc').innerHTML=S.map((s,i)=>`<button class="card${s.dark?' dark':''}${s.wide?' wide':''}" onclick="openSvc(${i})"><img class="cimg" src="${IMG(s.img,s.wide?900:600)}" alt="${s.n}" loading="lazy"><h3>${s.n}</h3><span class="sub">${s.sub}</span><span class="pr">${s.p}<i>Детали →</i></span></button>`).join('');
 $('svcSel').innerHTML=S.map((s,i)=>`<option value="${i}">${s.n} — ${s.sub}</option>`).join('');
-function openSvc(i){cur=i;const s=S[i];$('mCat').textContent=s.cat;$('mTitle').textContent=s.n;$('mDesc').textContent=s.d;$('mPrice').textContent=s.p;$('mDen').textContent=s.den;$('mSes').textContent=s.ses;$('mHeal').textContent=s.heal;$('mLast').textContent=s.last;$('mPh').textContent='Фотографија: '+s.n.toLowerCase();$('mFaq').textContent=s.last?('Резултатот '+s.last.replace('трае ','трае ')+', зависно од кожата и грижата.'):'Зависи од третманот — ќе те советуваме на консултација.';$('modal').classList.add('open');document.body.style.overflow='hidden'}
+function openSvc(i){cur=i;const s=S[i];$('mCat').textContent=s.cat;$('mTitle').textContent=s.n;$('mDesc').textContent=s.d;$('mPrice').textContent=s.p;$('mDen').textContent=s.den;$('mSes').textContent=s.ses;$('mHeal').textContent=s.heal;$('mLast').textContent=s.last;$('mPh').style.backgroundImage=`url(${IMG(s.img,900)})`;$('mFaq').textContent=s.last?('Резултатот '+s.last.replace('трае ','трае ')+', зависно од кожата и грижата.'):'Зависи од третманот — ќе те советуваме на консултација.';$('modal').classList.add('open');document.body.style.overflow='hidden'}
 function closeSvc(){$('modal').classList.remove('open');document.body.style.overflow=''}
 function bookThis(){$('svcSel').value=cur;closeSvc();location.hash='';$('zakazi').scrollIntoView()}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeSvc();$('chat').classList.remove('open')}});
