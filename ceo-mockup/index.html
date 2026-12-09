@@ -83,7 +83,7 @@ section.block{padding:96px 0}
 .ba-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .ba-item{display:flex;flex-direction:column;gap:12px}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:4px}
-.pair .ph{aspect-ratio:3/4}.pair .ph+.ph{background:var(--line)}
+.pair figure{margin:0;position:relative;aspect-ratio:3/4;background:var(--sand);overflow:hidden}.pair img{width:100%;height:100%;object-fit:cover;display:block}.pair figcaption{position:absolute;left:10px;bottom:10px;background:rgba(10,10,10,.72);color:#F5F0E8;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;padding:5px 9px}.demo{font-style:normal;font-size:11px;font-weight:600;color:var(--gold-d);border:1px solid var(--gold);padding:2px 6px;margin-left:6px;white-space:nowrap}
 .ba-item span{font-size:14px;font-weight:500}
 @media(max-width:800px){.ba-grid{grid-template-columns:1fr}}
 
@@ -248,12 +248,12 @@ summary{cursor:pointer;font-size:14px;font-weight:500}details p{font-size:14px;m
 <div class="wrap">
 <div class="head">
 <div><span class="eyebrow">Резултати</span><h2>Пред и после</h2></div>
-<p>Вистински клиенти, објавени со нивна писмена согласност.</p>
+<p>Вистински клиенти, објавени со нивна писмена согласност. <em class="demo">Демо приказ</em> — во финалната верзија тука одат фотографии од клиенти на CEO.</p>
 </div>
 <div class="ba-grid">
-<div class="ba-item"><div class="pair"><div class="ph">Пред</div><div class="ph">После</div></div><span>Пудер обрви</span></div>
-<div class="ba-item"><div class="pair"><div class="ph">Пред</div><div class="ph">После</div></div><span>Lip blush</span></div>
-<div class="ba-item"><div class="pair"><div class="ph">Пред</div><div class="ph">После</div></div><span>SMP · скалп пигментација</span></div>
+<div class="ba-item"><div class="pair"><figure><img src="https://images.unsplash.com/photo-1651839633408-3fccd671b832?auto=format&fit=crop&w=500&h=660&q=70" alt="" loading="lazy" style="filter:brightness(1.14) contrast(.62) saturate(.55);object-position:center 20%"><figcaption>Пред</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1651839633408-3fccd671b832?auto=format&fit=crop&w=500&h=660&q=70" alt="" loading="lazy" style="object-position:center 20%"><figcaption>После</figcaption></figure></div><span>Пудер обрви <em class="demo">Демо</em></span></div>
+<div class="ba-item"><div class="pair"><figure><img src="https://images.unsplash.com/photo-1654374504608-67c4cfe65fca?auto=format&fit=crop&w=500&h=660&q=70" alt="" loading="lazy" style="filter:saturate(.15) brightness(1.06) contrast(.9);object-position:center"><figcaption>Пред</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1654374504608-67c4cfe65fca?auto=format&fit=crop&w=500&h=660&q=70" alt="" loading="lazy" style="object-position:center"><figcaption>После</figcaption></figure></div><span>Lip blush <em class="demo">Демо</em></span></div>
+<div class="ba-item"><div class="pair"><figure><img src="https://images.unsplash.com/photo-1644199161554-f9e84cd64b7b?auto=format&fit=crop&w=500&h=660&q=70" alt="" loading="lazy" style="object-position:center 30%"><figcaption>Пред</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1774438024128-6d31af27abc2?auto=format&fit=crop&w=500&h=660&q=70" alt="" loading="lazy" style="object-position:center 30%"><figcaption>После</figcaption></figure></div><span>SMP · скалп пигментација <em class="demo">Демо</em></span></div>
 </div>
 </div>
 </section>
