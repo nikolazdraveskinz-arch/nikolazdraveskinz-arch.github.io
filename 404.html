@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page moved</title>
+<script>
+  // Projects that moved to the creative-nik organization: send old links to the new address.
+  (function () {
+    var moved = ['/wis-macedonia_1/', '/wis-macedonia/', '/ceo-mockup/'];
+    var p = location.pathname;
+    for (var i = 0; i < moved.length; i++) {
+      var base = moved[i];
+      if (p === base.slice(0, -1) || p.indexOf(base) === 0) {
+        location.replace('https://creative-nik.github.io' + (p === base.slice(0, -1) ? base : p) + location.search + location.hash);
+        return;
+      }
+    }
+  })();
+</script>
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; color: #1a1a1a; background: #fafafa; }
+  main { text-align: center; padding: 24px; }
+  a { color: #1a5fb4; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Page not found</h1>
+  <p><a href="/">Go to the home page</a></p>
+</main>
+</body>
+</html>
